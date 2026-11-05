@@ -6,7 +6,11 @@
  * Caches raster tiles at Cloudflare Edge for 30 days.
  */
 
-export async function onRequestGet(context: any) {
+interface Env {
+  CARTO_API_KEY?: string;
+}
+
+export async function onRequestGet(context: { request: Request; env: Env; waitUntil?: (p: Promise<any>) => void }) {
   const { request, env } = context;
   const url = new URL(request.url);
 
