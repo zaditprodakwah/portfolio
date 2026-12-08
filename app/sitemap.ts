@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/layanan/olah-data-statistik-sinta/",
     "/layanan/solusi-web-performa/",
     "/layanan/digital-services/",
+    "/esg-studio/",
     "/solusi/",
     "/paket-solusi/",
     "/landing-300rb/",
